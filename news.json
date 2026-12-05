@@ -1,0 +1,149 @@
+{
+ "updatedAt": "2026-12-06 01:41",
+ "cats": [
+  {
+   "key": "kanko",
+   "label": "沖縄観光"
+  },
+  {
+   "key": "ryoko",
+   "label": "沖縄旅行"
+  },
+  {
+   "key": "spot",
+   "label": "観光地"
+  },
+  {
+   "key": "hotel",
+   "label": "ホテル"
+  },
+  {
+   "key": "gourmet",
+   "label": "グルメ"
+  },
+  {
+   "key": "airport",
+   "label": "空港"
+  },
+  {
+   "key": "bus",
+   "label": "バス会社"
+  },
+  {
+   "key": "park",
+   "label": "バス駐車場"
+  },
+  {
+   "key": "event",
+   "label": "イベント"
+  },
+  {
+   "key": "tw",
+   "label": "日台"
+  },
+  {
+   "key": "kr",
+   "label": "日韓"
+  }
+ ],
+ "items": [
+  {
+   "c": "spot",
+   "t": "ジャングリア沖縄",
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2U19MdzFhS1d4VmU5cnVlTFRrQ2toV0lLenN0dlUxemdla29taDNUNjljaTBMQU1XdTN3TTNXR2ptQktpdE1sMlhDdHB5eGlrdS1aR2VDZ3VUbFRtY3Rzc1NR?oc=5",
+   "s": "日経クロストレンド",
+   "d": "2026-12-05T10:45:22+00:00"
+  },
+  {
+   "c": "kanko",
+   "t": "沖縄県、10月の入域観光客 前年比4.3％減少",
+   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwVUlwZ0ZObEJzUzJnaGVpNGdwR1pCcUV5REl1X3RWeGpHdk9rSElkMU1xWDQtWm52dG9mcnBFNTJpZ2lEY0lubGp4bk1CaTd6UDJQaQ?oc=5",
+   "s": "観光経済新聞",
+   "d": "2026-12-05T02:31:03+00:00"
+  },
+  {
+   "c": "kanko",
+   "t": "クィーンたちに聞く！沖縄観光の今とこれから – Quebee キュエビー",
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80SEQ5RUM1NloxWG0yTC1GODJHbndPaXRMbWZrNHJENXlKb1M3bHRIRkdFNVRQTE9BMng5OWkzcG15akVxbG5qaGFlY21CYzRfVHo5NU9HWWd4Tk9DMWxNU01n?oc=5",
+   "s": "QAB 琉球朝日放送",
+   "d": "2026-12-05T02:00:08+00:00"
+  },
+  {
+   "c": "hotel",
+   "t": "サービスコン金賞に寺井さん レストラン接客技術力競う ザ・テラスホテルズ 沖縄",
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SM1lUWm1CNHNVQktaUUlVaF92aHF1c2NRWnZHbHp2QVByc3lPaEQ4WEZZak5BRlU3bzdaa1ZiVlM3ZGpMLXhoamhrSjZRNmhMVEFjN3EwWG05V0VvRXZlU1p3?oc=5",
+   "s": "琉球新報デジタル",
+   "d": "2026-12-04T20:00:00+00:00"
+  },
+  {
+   "c": "airport",
+   "t": "那覇空港の格納庫増設 沖縄県、PFIも検討 27年3月まで調査",
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2SEZ3b2tVc1BxLTN1enZZajk0QkllZGpZTlBYTjFwX1lxVi1GSDVvTXNpM0FyMEpuQi16ZUtJR3E0VFlxSm1zeG56Ri1KWTJER2JlTHoyZDNXcllsTHVnQXB3?oc=5",
+   "s": "琉球新報デジタル",
+   "d": "2026-12-04T20:00:00+00:00"
+  },
+  {
+   "c": "kr",
+   "t": "アドベンチャー、韓国OTAとインドのBtoB旅行会社を子会社化、韓国で訪日商品の販路拡大、海外ホテルの品ぞろえも強化",
+   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vS2tTZW96M0VTN0ZXd09UdC1wQjVvb3M1T2ZSVEhWQnh1QkNQUXd5eFpIeW1IUFZfSkt4THBEM3BETVU3MmV6bExtbzVUVExaTC1ndA?oc=5",
+   "s": "トラベルボイス",
+   "d": "2026-12-04T12:28:57+00:00"
+  },
+  {
+   "c": "tw",
+   "t": "OTAサイトを活用した台湾市場向けインバウンド誘客促進事業に係る企画提案の公募",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42eFdYcUVQWUppbWxYWUI5R2pZeW1VX0N3dkViWXV5NGp4eWh1alhEVGpDTUJJb3BWd2djS3RzcXBmUGhlb202TFhlX3dId1A0?oc=5",
+   "s": "トラベルボイス",
+   "d": "2026-12-04T08:37:30+00:00"
+  },
+  {
+   "c": "tw",
+   "t": "【沖縄】ジェットスター、那覇―台湾便6日就航 インバウンド需要に対応",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zeHd4UUhlZDlIRTl5TVFlUHoyWWJXUzl4SVBkY1RJNS04RldLbnhldVBTSER1cXNmNUdmSHpZWHpFVWlNQzNTREdtLUh0MmtTdFctaWJaTGNnMDdmQ2lKOXZlVTJETFdZWTZXQw?oc=5",
+   "s": "日本経済新聞",
+   "d": "2026-12-04T03:47:02+00:00"
+  },
+  {
+   "c": "event",
+   "t": "沖縄初開催！ガンダムグッズ大集合！デパートリウボウにて2027年1月22日(金)より「THE GUNDAM BASE POP-UP in OKINAWA」開催決定！",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qdFpGX1BSSTVZbmx5T1ZRdjlCWTN4aHlHZndlM0JMNm8wN2lCUXFYQ2l3YkY5a21URC1kOXE3Q1c5dDl3ZFZRR3F1ZURkRzdEdG1QaHFGUzNIYmVXRGc?oc=5",
+   "s": "沖縄タイムス社",
+   "d": "2026-12-04T03:00:00+00:00"
+  },
+  {
+   "c": "hotel",
+   "t": "3か月限定販売 蟹の旨味に酔いしれる冬の晩餐 蟹尽くし会席|沖縄 ラグナガーデンホテル",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12NU1IWG01UVQxQndraU90bFFTQUZEZXVhUUxxMjN5MGdDT1I2aHM4QlhCSGRheXMxUHNqNUVjaVJJZWxNZ3c2d2g4UXJIMDJkLVN4dGFESDRyandYdUE?oc=5",
+   "s": "沖縄タイムス社",
+   "d": "2026-12-04T02:38:26+00:00"
+  },
+  {
+   "c": "ryoko",
+   "t": "中３沖縄研修旅行、平和学習や首里城へ・水牛車に乗る体験も…京産大附属",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMldfZUNqMnEtSHRPVHRYZHRiZEJTNkNFTXMxMUdCa18wZVk1eUEyQkp2UWlYVVhSQkhLeDJvUTVtWWdYa1VjajBxSTl2QVZSdUg4UVhFV2hrUGFiZjh5QjdLaEVfQy1XUkU5UlFZVXVzZWxVZUJheC1tanRsZTVSU2FOeE9nMnlfZGc?oc=5",
+   "s": "読売新聞",
+   "d": "2026-12-04T00:00:00+00:00"
+  },
+  {
+   "c": "event",
+   "t": "ビール飲むには「ちょうどいい」 那覇市久茂地で黒ラベルのイベント開催、あすまで",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vR2h0Uy1xRkVfZTBBY1gzb2JnME1heThvZ2txUEJDdlJOM2NjRjA5NjFvT3R5SlNKeUVqN3lOaVRXalJ4ZlNKbmN4Ymk1Y3BTY2hqeUlDTGhFbkhjR1E?oc=5",
+   "s": "沖縄タイムス社",
+   "d": "2026-12-03T22:46:00+00:00"
+  },
+  {
+   "c": "spot",
+   "t": "首里城、7年ぶり復活",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLS0NqQ2xLakxCcmE5eWpuMzgxb21SOGpibVp2OGVzbUtqRzN2eUhIY1RoX3V1a0J6dU5DTmlFdURRSzRUWmRxdndocmtpX19ZbGswLW9XLWliTGxpbWZHeDVhcGpLYnBmQ1hCWHJDN0M?oc=5",
+   "s": "毎日新聞",
+   "d": "2026-12-03T21:00:00+00:00"
+  },
+  {
+   "c": "airport",
+   "t": "MRO新格納庫整備へ 那覇空港に計画 県調査 航空関連産業 集積目指す",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zd1dRaGNkbWFDczJ5Vm5GTU1UQ3RrYWFzUnQyVlNjbW1jSDZIenJxeGVwZnlKYW5QbktsZnlpWXhqR3hHSHZxd2FDbkZWUTh2YWxwaXd5dmhkTDA0T1E?oc=5",
+   "s": "沖縄タイムス社",
+   "d": "2026-12-03T19:00:00+00:00"
+  }
+ ]
+}
