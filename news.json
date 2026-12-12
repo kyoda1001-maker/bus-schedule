@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11 21:47",
+ "updatedAt": "2026-12-12 21:57",
  "cats": [
   {
    "key": "kanko",
@@ -48,6 +48,13 @@
  ],
  "items": [
   {
+   "c": "bus",
+   "t": "北谷と首里城を直結 シャトルバス「北谷・首里ライナー」 沖縄県が実証運行 来年3月末まで",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzcE9jZGFBR2tnOXMwRkNPNWFrcEJBYWRkamJ6eV9jekRRYlBjUjUzX1VyTlE1X3NOVC1PNU1odXRGbkhPeWdXdEFaWWFLUWp0TlBYNEx1eFg5RWdmQ2c?oc=5",
+   "s": "沖縄タイムス社",
+   "d": "2026-12-12T05:36:00+00:00"
+  },
+  {
    "c": "spot",
    "t": "ジャングリア、年パス販売へ 12歳以上1万3200円 食事やグッズは5％引きに",
    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wTUdPUWxCRnRBMUI1ZVVCWV9FODFETnB2ek9SQ0lrZzkxSEM0TzBUa1VSWGFTLWUzUXpxTm5mTFZBMzF2eDQtQ0pQZ00tZExTamxWUVRUOUxtQjd1eHc0V3NyV3FYc1VhM3k5RW5MRlRuNXBxX0E?oc=5",
@@ -83,6 +90,13 @@
    "d": "2026-12-10T20:00:00+00:00"
   },
   {
+   "c": "hotel",
+   "t": "フサキビーチリゾート ホテル＆ヴィラズ 冬の石垣島で楽しむクリスマスとお正月のランチブッフェを開催",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pN3hTNHd5RlZLMlVMalFJX002cnBiWFctcUdSMlA2bGhoODdKVndiV0E3N0NGR1hyNGFNSkpWOEFjWHJydmZVaV9MSjNlUHdjVUtZelpEN0hMRTlDenc?oc=5",
+   "s": "沖縄タイムス社",
+   "d": "2026-12-10T06:00:00+00:00"
+  },
+  {
    "c": "spot",
    "t": "ジャングリア沖縄は「再スタートするつもりで」…経団連・筒井会長が会見「後押し考えたい」",
    "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Mb19tRjBFSWVQTHJTalNXZFpReVZscUcyQVN2Q2NIZ1AxUnRVQ21aeDB0TzNHTTNZcFB4UE9ERDNfeEF4c1BJN1ZTZWFqS0JUQUJ6S1Vua093cW5nTHkzRHp2Z1Y?oc=5",
@@ -95,69 +109,6 @@
    "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1UU1TTW9WeU1YT0JrYnZRdDJ2dVpQNVFaWkVjMGZfOTNEbDJnTkpnWldTZElFZFg0dm5ZWHZuT3RkVU9Vc1M3NkJvWnN0Q3N4aXVWSlkteF9wX2M5OFNOMDBn?oc=5",
    "s": "琉球新報デジタル",
    "d": "2026-12-09T20:00:00+00:00"
-  },
-  {
-   "c": "event",
-   "t": "【第2弾情報解禁】沖縄限定カプセルトイや次世代3Dフォト、青鬼の館内グリーティング詳細を公開！『青鬼VR ブルーベリー量産計画 in イオンモール沖縄ライカム』2026年12月16日（水）より開催！",
-   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvdTkyZUhkNERBTzczdTdDUU5TZ1duNkU0Z3VFdHJlekZ2SEFqTFNHQmtmOHJrYnhlbFJHRERMcm84MlVJeWZhQ1o4RUJGdEdnR0ZvamVWdUNIQWxwTnc?oc=5",
-   "s": "沖縄タイムス社",
-   "d": "2026-12-09T09:00:25+00:00"
-  },
-  {
-   "c": "airport",
-   "t": "下地島空港「目的外禁止」文書から消える 知事は指示を否定「今、初めて聞いた」",
-   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aQkVtTlVaREEyQlo1SWVVUTVvWFdhbk1uLUpWa3g5OXVqbURzd2xqZFZzeE9CRHBKamZqTkNiQ1M1cXFnaXBNdUwtb2tpN1dLRFdGT0E1aEg2UjJ0SkE?oc=5",
-   "s": "沖縄タイムス社",
-   "d": "2026-12-09T06:59:00+00:00"
-  },
-  {
-   "c": "ryoko",
-   "t": "沖縄 石垣島で高校生が修学旅行のバスガイド実習",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLNW90emYwaDRLR0xlZzBOZzRSb2cteVBWdnNad19DWjh1VHA1cWd5V3owZTE0eXUxMy1seWk5MzNkMnVqcmR2cHhXQXdRVVpURVFlR0UwYzIxM2NEaWE4?oc=5",
-   "s": "NHKニュース",
-   "d": "2026-12-09T06:17:00+00:00"
-  },
-  {
-   "c": "bus",
-   "t": "沖縄の離島で初、自動運転EVバスを実証運行 石垣市で12月14～24日、無料で体験試乗",
-   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBidkVyM0Q4MFNBcG5kLWJfcXVoTE8yeFhwRUZEYWZ6MFJkYTE2V0hrQ2QzVjFUWG9TYXFDN19HWHNCaVRRZGpIUnRiRXVQV29XOTBsaFpLMEY3QldRM3c?oc=5",
-   "s": "沖縄タイムス社",
-   "d": "2026-12-09T06:00:00+00:00"
-  },
-  {
-   "c": "airport",
-   "t": "【速報】JAL搭乗システムに不具合 那覇空港で複数便に遅延、羽田など各地でも",
-   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DMEJINDlpaDdrOEExeXV1bzBhSk02YWEyaWEwY1BadW1IbWZTS29LX3ZTUWZiNEpFS0xHcFdIMncyVnFhMUlhZXMtamZSYXphUlFvVnVpelAyRmdmZ1E?oc=5",
-   "s": "沖縄タイムス社",
-   "d": "2026-12-09T05:40:00+00:00"
-  },
-  {
-   "c": "kr",
-   "t": "関空の10月外国人旅客数、11か月連続で前年割れ 韓国・東南アジア方面は前年超え",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ncGV4ZTNsb1FaNkpBQVlud1U5YXR4WHU0aFlEdU5WTmdNY3p3Mko0N1ZzWUxUc1lHVWtUQnFadzQwR0FNaUwzeVl0b3I1M2x5cW8tWVFGcVh1YTJUa252T05qOHV2RVBZZ1E?oc=5",
-   "s": "訪日ラボ",
-   "d": "2026-12-09T04:25:43+00:00"
-  },
-  {
-   "c": "ryoko",
-   "t": "2027年春、花粉の季節は沖縄で暮らすように。暮らしの発酵ホテルが「避粉旅行」を提案、10連泊以上50％OFF",
-   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HaWJ3YXV4TFBXUV96REdoWGR2X091S3Z5UHN6NXVhUGJVTVNsY1BRcUh0YlNNWDRYa05CSVBEQ3lJUHJ5bjUtQVRPVjh1ZmdQZnhpTFBLd1lYUnBuOHc?oc=5",
-   "s": "沖縄タイムス社",
-   "d": "2026-12-09T02:43:10+00:00"
-  },
-  {
-   "c": "tw",
-   "t": "タイガーエア台湾、27年2月に高雄～羽田線でチャーター便を運航 春節の旅行需要に対応",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mNmRWajJPU0pVa2NPTmtDaXR5Um9fV3c4WFJPcXpETXlZWjVDSXVrdkd5VlBseFhMamF2TFBURDl2UWtZeXJPQm1sbER4NWM1d3AtdktsRFZkakE1SmxVOUtaa0dqekhHRzBLSW1yMA?oc=5",
-   "s": "訪日ラボ",
-   "d": "2026-12-09T01:02:02+00:00"
-  },
-  {
-   "c": "hotel",
-   "t": "「沖縄マリオット・リザン・リゾート＆スパ」、12月1日リブランドオープン 沖縄県初",
-   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfUkxtdzRnYU5nNElMSVdoak92bHBqYkZSZW16ZG12Yk1wVUE3TUxWYzVEMDFhZ2dpTjRPakV3OTQ3YUtFQ1dRSjFjNmZTbWFRbE1MaDFwcw?oc=5",
-   "s": "TRAICY（トライシー）",
-   "d": "2026-12-08T21:20:34+00:00"
   }
  ]
 }
