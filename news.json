@@ -1,0 +1,121 @@
+{
+ "updatedAt": "2026-12-19 22:42",
+ "cats": [
+  {
+   "key": "kanko",
+   "label": "沖縄観光"
+  },
+  {
+   "key": "ryoko",
+   "label": "沖縄旅行"
+  },
+  {
+   "key": "spot",
+   "label": "観光地"
+  },
+  {
+   "key": "hotel",
+   "label": "ホテル"
+  },
+  {
+   "key": "gourmet",
+   "label": "グルメ"
+  },
+  {
+   "key": "airport",
+   "label": "空港"
+  },
+  {
+   "key": "bus",
+   "label": "バス会社"
+  },
+  {
+   "key": "park",
+   "label": "バス駐車場"
+  },
+  {
+   "key": "event",
+   "label": "イベント"
+  },
+  {
+   "key": "tw",
+   "label": "日台"
+  },
+  {
+   "key": "kr",
+   "label": "日韓"
+  }
+ ],
+ "items": [
+  {
+   "c": "hotel",
+   "t": "ロワジールホテル那覇 – Quebee キュエビー",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hUUJmZ0k2Ui1PNWlsaXRqOGp2TDFDa2tzc18wY2RyamlTQS0yVzBXNEd6LWFUMGIzaGotTGJ3eVhiSVhnanoxTGRIYWxCVDVJa0Rkd0NjZ0dmWVdQS1RB?oc=5",
+   "s": "QAB 琉球朝日放送",
+   "d": "2026-12-18T08:28:03+00:00"
+  },
+  {
+   "c": "ryoko",
+   "t": "‟ホテル発“のPODCAST番組「RESOL HOTELS 旅のトークラウンジ」第4弾“那覇編”を2026年12月18日（金）より配信開始",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85SjFlbFJrNjRYUGYzX0lQdTVxaTU3QmgwTHBvWjk3OExzX25tMndrV19MeXJBa1BxM3loSlludTFpODZvcHZ3N1NlMlpleVBuOGRvWE5tRWpINkQ0M1E?oc=5",
+   "s": "沖縄タイムス社",
+   "d": "2026-12-18T01:00:00+00:00"
+  },
+  {
+   "c": "kanko",
+   "t": "10個の台風が接近した沖縄 観光被害額は248億円 OCVBが初の試算",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQa2NTb3owVHpseUx1YWYwQmNMc1NNYUFvT3BYN1pPdzV5VkVWM25oR0RQcVJXV3JKUG9JSUMtbEcxOXY4cFR0UHBvQ0d3RGRsc3J4c1N2THFXMWUwVmc?oc=5",
+   "s": "沖縄タイムス社",
+   "d": "2026-12-18T00:00:00+00:00"
+  },
+  {
+   "c": "spot",
+   "t": "ジャングリアでパーティーを…屋外ショーやレストラン貸し切りプラン開始、料金は１人１万７６００円",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NX0ZHeHV3WUtZcV9ZQ0VEMVNRb1dycG5SRlpLRGZuM1pKV3ZvVy10MmJkb2U5Vk1UVHd5Xzl5djRMMFEzdjNBMXJ6ZG15MHFVTy16WnJwOHd1cEtQZ0ZoQ0pwNjQ?oc=5",
+   "s": "読売新聞",
+   "d": "2026-12-17T22:30:00+00:00"
+  },
+  {
+   "c": "airport",
+   "t": "ハワイ・沖縄 空港連携合意 定期便就航 調整へ",
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6QmZQeXVlRXBzWlBGQnF6aE9sclpaTV9zOTJSdUNxZHRzYnBKYWhVUWU3Qzhxek1ReVM5YVlVVWVnVVlVbFd5bEtwdDhSOVFhRlIxRjFjUEMzVmYxd2I3VElB?oc=5",
+   "s": "琉球新報デジタル",
+   "d": "2026-12-17T20:00:00+00:00"
+  },
+  {
+   "c": "airport",
+   "t": "国内の特産品を那覇空港で販売 きょうからフェア",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ramFucUFadWZvSzZMbWlXWjR4TkVlY2FiZzdvN2QtaUhqSl9Obzgyd0x6d0trQjlxUG9CMXZENEhRZnlzWG52aTkwZzAtUW5rYkNGbmUzb2FDRVdsZ1E?oc=5",
+   "s": "沖縄タイムス社",
+   "d": "2026-12-17T18:57:00+00:00"
+  },
+  {
+   "c": "kanko",
+   "t": "【WEB限定】定番の沖縄そばに異変？ 2026年、台湾・香港・韓国客の沖縄土産「関心」ランキング",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKMWdwS0N1RUdvYTUwTkVNQThidXFzMlR0VWFQX0ZaZW1hZW1mTllDVlZLZXh4M1h6cVJLMXVjQTJJNjBNRElValFXeExHa1k0RS03WjFZNVRKZ25DN2c?oc=5",
+   "s": "沖縄タイムス社",
+   "d": "2026-12-17T00:00:00+00:00"
+  },
+  {
+   "c": "kr",
+   "t": "2026年11月訪日客数362万人で11月過去最高、韓国は単独市場初の1000万人突破",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qeXBEUkRMTTRwcGt0Q1drOUEtY29RamloRno3bjRwX0VCVGFPblJVS3lJMEFrWjdqTVdEd3Fkd0wyZ3E2NXlXb2Nfb2llbFUzSDVMV3Zn?oc=5",
+   "s": "やまとごころ.jp",
+   "d": "2026-12-16T23:00:47+00:00"
+  },
+  {
+   "c": "spot",
+   "t": "クリスマスツリーに生きた「ヘビ飾り」 おきなわワールド 南城・沖縄【写真】",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOeWNrOUFEZ3dXVEhYV1dPOVRuU05DMVJSVWc2a3psSWxsXzZVeTVRbmxuWF9ra3pnYWI2ME41a0UxQXg4Vlg3RFJiRHU4MzQ0Z1BGa1ZWWTlOMUkxRkE?oc=5",
+   "s": "琉球新報デジタル",
+   "d": "2026-12-16T20:00:00+00:00"
+  },
+  {
+   "c": "kr",
+   "t": "韓国訪日客、初の１０００万人 円安ウォン高、中国客減を補う",
+   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aQ050NzVpbXMxd1FMNjZIWEVFVlhweTFvcXBQVVVsSnlsQ1RaNVNMa092dTUxVFh4YmZvS2I5YmhyLVk3M293ZTNjQTRkTWYwUFhlbFI0cTVFeVZ6?oc=5",
+   "s": "朝日新聞",
+   "d": "2026-12-16T20:00:00+00:00"
+  }
+ ]
+}
