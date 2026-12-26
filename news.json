@@ -1,0 +1,149 @@
+{
+ "updatedAt": "2026-12-26 12:49",
+ "cats": [
+  {
+   "key": "kanko",
+   "label": "沖縄観光"
+  },
+  {
+   "key": "ryoko",
+   "label": "沖縄旅行"
+  },
+  {
+   "key": "spot",
+   "label": "観光地"
+  },
+  {
+   "key": "hotel",
+   "label": "ホテル"
+  },
+  {
+   "key": "gourmet",
+   "label": "グルメ"
+  },
+  {
+   "key": "airport",
+   "label": "空港"
+  },
+  {
+   "key": "bus",
+   "label": "バス会社"
+  },
+  {
+   "key": "park",
+   "label": "バス駐車場"
+  },
+  {
+   "key": "event",
+   "label": "イベント"
+  },
+  {
+   "key": "tw",
+   "label": "日台"
+  },
+  {
+   "key": "kr",
+   "label": "日韓"
+  }
+ ],
+ "items": [
+  {
+   "c": "gourmet",
+   "t": "首里城公園で琉球料理を学ぶ 「花ぼうる」の形作り体験や歴史講座も 12月26、27日",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PZ2FOUUlPZi02VXQtM19GS1ZIdDVEYzhBdDZUOU9PZUxVZjZ5blFobnducGUydkJJRWpiTHFPeHIwRFJVdkV5MkJRMVRlQ2JrNVMzbnR4MzlBSzlCVkE?oc=5",
+   "s": "沖縄タイムス社",
+   "d": "2026-12-26T01:32:00+00:00"
+  },
+  {
+   "c": "airport",
+   "t": "松本空港―那覇空港に新定期路線就航 FDAが来年7月から毎日1往復",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqdWdURzBDMmprdGxidlR1cjJIYnNPWEVnbGRVTzFlNTR2ZV83QTduNFdTcVFhd0RFVk1HOWxLNFlkeWVKV2E3WG5yaDlfekFoMWxPWXVXejVSaVN1Nm9NSHdfSGgzRmJCN3JwSldtZTQ?oc=5",
+   "s": "信濃毎日新聞デジタル",
+   "d": "2026-12-25T09:40:00+00:00"
+  },
+  {
+   "c": "hotel",
+   "t": "ポラリス・ホールディングス[3010]：沖縄県那覇市のホテル物件に係る定期建物賃貸借予約契約の締結に関するお知らせ 2026年12月25日(適時開示) ：日経会社情報DIGITAL",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BU2tiWER0OUlpOE5keTJjMDFiQWZtaVloWU5qdG8xUlhjcVY4WUFVTFN3SHF1dUZwWjZPNzIwT0J5VFJIcl9TUlNrZDNhdWhIT1cxNVBNNEMtaU5ydVl2UmMweHhxUDdVdWc?oc=5",
+   "s": "日本経済新聞",
+   "d": "2026-12-25T08:00:00+00:00"
+  },
+  {
+   "c": "kanko",
+   "t": "国際線観光客44.7％増 台風30号で甚大な被害 沖縄県出先機関が重大ニュース13項目",
+   "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHdGE0aUFpRTRVY012dmIyRU5wZjVFWXcwUFhaaWNPV3RSOGNUbkVkZE5fOFRTSmotZ1d0enZlN0JHS29PcWtlS05GN1VScjF6S29xYmNYa1g?oc=5",
+   "s": "沖縄八重山日報",
+   "d": "2026-12-24T23:00:32+00:00"
+  },
+  {
+   "c": "spot",
+   "t": "「花ぼうる」粘土作り体験も 琉球料理学ぶ催し、26・27日に首里城公園",
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1UXpGRC1pUDcxa1dINXlTdkM3blZCMkhrSVBnakc0WXB1YU9OdzcyU3pQY2k2czA4SDNsRGRoV1hLTm5Eb0JuUEZHVEFVbGhxWDVnYWdpdjVrb0FZWEU4MTBR?oc=5",
+   "s": "琉球新報デジタル",
+   "d": "2026-12-24T20:00:00+00:00"
+  },
+  {
+   "c": "kr",
+   "t": "インバウンド消費“中国半減”続くも全体好調 伸びる「韓国」",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWXZOUldaT0kzX3AtdFFGQU1YaW1NaEw3eTgxb0xZOW05a0JHNnFCQXctX2VtZURYLXozVXEtUElSVHNrU05ucFhnZGtiN09zRGEyUFpYbHFqSm1sdnRXSThDZ19SeFRwdVFGaV9zalZfQUhrbnJVQzNDdUxZNDNZYVlCOTNaZXFuLUE5UVpNSmJ4WE9r?oc=5",
+   "s": "日経クロストレンド",
+   "d": "2026-12-24T15:00:00+00:00"
+  },
+  {
+   "c": "ryoko",
+   "t": "まだ間に合う！年末年始の沖縄旅行。沖縄特化型レンタカー予約サイト「OKIREN」が直前割りキャンペーンを開催！",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XMU1zenpJbFhQSm9DdzE0MzUtNWMwSVF1aW1OYnhfeU9NbU5sUkRsQTByU250aGJscEF6bnJhOUtYNldzWmVPa01DaEYyOEVFTmtrN3ljV1BiTjVsdFE?oc=5",
+   "s": "沖縄タイムス社",
+   "d": "2026-12-24T08:38:31+00:00"
+  },
+  {
+   "c": "kr",
+   "t": "「韓国絶景30選商品コンテスト」受賞商品発表 最優秀は阪急交通社の伝統行事の鑑賞ツアー",
+   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDY1M1TWpIZ3R5WmU1NE1MeGNhTlpaUFc2WGNvMG9jNWVVVnlCV013UjZKNFRJSVl5bjB0eWRwYmR2bWJlRmthMkJRR1pnNllWQXJTZU01Zw?oc=5",
+   "s": "観光経済新聞",
+   "d": "2026-12-24T08:05:09+00:00"
+  },
+  {
+   "c": "kanko",
+   "t": "【新規提携】航空券＋宿泊がお得な「グットリ」に、「変なホテルプレミア沖縄 那覇美栄橋」が登場。JALのダイナミックパッケージと宿泊単品サイトの先行予約を12月24日に開始。",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zT1NKTkRFSjlPTGZFb1JIeXhydXhobVRSalZRcnhJS0UzeWw3Qzd0UVFMSmlPQ3ZHRW1yOGhzNVpSVXFLMTJPVDU4MDJqNjZiWUQ5UVV6QWI1ZXNxbVE?oc=5",
+   "s": "沖縄タイムス社",
+   "d": "2026-12-24T07:30:00+00:00"
+  },
+  {
+   "c": "event",
+   "t": "沖縄の2月は、ジャングリアでも野球に夢中！プロ野球キャンプ応援イベント「BASEBALL ファン フェスタ 2027」開催決定！",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sVkdrNjk0MkxiUnJ4Zm5OWkRXOHNub0NmMm5GdTNwT29pbGZ2bVhXWHdsUmFwM2NrNl9pY1d4Uk1FZTRmYzgwTU9SX3RFbThoazFqWDBxRTROdVJGaWc?oc=5",
+   "s": "沖縄タイムス社",
+   "d": "2026-12-24T06:00:00+00:00"
+  },
+  {
+   "c": "ryoko",
+   "t": "沖縄・那覇旅がもっと楽しくなる！那覇市内に3ホテルを展開する『ヒューイットリゾート』が総合ガイドサイトを公開。NBTI診断や2泊3日のモデルコースなど泊まりたいホテルが見つかる旅のヒントを集約。",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80Zk1OU1NOaURPeWk0NUtGRG54OWliLThSX09qQkhuLTZsS3F4QUZsWFp2UE9mWG5DVnJvLVNNeXlkSU5lTHpoTkZSNXVXZ0I5SkVCNzlwVTlreTVVdUE?oc=5",
+   "s": "沖縄タイムス社",
+   "d": "2026-12-24T02:10:49+00:00"
+  },
+  {
+   "c": "airport",
+   "t": "国際リゾート地の那覇とハワイ 空港の強みと課題を共有 直行便の実現は 那覇空港ビルディング・照屋義実社長",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1laVVwVEF2V1QyWFRCcVBERkprRFN1NjFmVUJfUHFzNHQ3d1dsLUhpbmVlT2ctZ18xbFo1UmhFdjQxYWFQVGZRZl9fVzFYNDZVd3A5M3BvaEdnMFlNNUE?oc=5",
+   "s": "沖縄タイムス社",
+   "d": "2026-12-24T02:10:00+00:00"
+  },
+  {
+   "c": "hotel",
+   "t": "【NANJU】静寂の海を望み、琉球の神秘を宿す「断崖の楽園」が宮古島に本日開業",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YRkppT0xxMXVFZkpPWDdOOVFfLVhXdWUxdHplQ3drUGVwNi1XbXdZbmNSbTJfZjJZckJ4d1BRdHJDZG9XQlc2Ql81MHNCX2hFbmswaVJmN0YzR0w4S3c?oc=5",
+   "s": "沖縄タイムス社",
+   "d": "2026-12-24T01:00:00+00:00"
+  },
+  {
+   "c": "spot",
+   "t": "［ニュース回顧2026］（1） 7年ぶり公開 見学続々 首里城正殿復元",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Id01scGp5dnJhSExOdXFQMjh3MjhOVkY2bnA5X09CNVVsR1M2Sk1fOURMOW9NanQ2U2Y3cHZHUXQxN0ttVW5Fbk5lcDhqUlhhcy1MN1NENHlFTmVzRVE?oc=5",
+   "s": "沖縄タイムス社",
+   "d": "2026-12-23T18:59:00+00:00"
+  }
+ ]
+}
